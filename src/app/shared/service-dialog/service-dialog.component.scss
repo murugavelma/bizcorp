@@ -1,0 +1,94 @@
+/* Dialog container */
+:host {
+    display: block;
+    animation: dialogFade 0.2s ease;
+  }
+  
+  /* Header */
+  .dialog-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 20px;
+    padding: 16px;
+  }
+  
+  .dialog-header h2 {
+    font-size: 1.6rem;
+    margin: 0;
+  }
+  
+  /* Close button */
+  .dialog-header button {
+    border-radius: 50%;
+  }
+  
+  .dialog-header button:hover {
+    background-color: rgba(0, 0, 0, 0.05);
+  }
+  
+  /* Content */
+
+  .dialog-content{
+    padding: 16px;
+  }
+
+  p {
+    line-height: 1.6;
+    margin-bottom: 16px;
+    color: #333;
+  }
+  
+  /* Section headings */
+  h4 {
+    margin-top: 24px;
+    margin-bottom: 12px;
+    font-size: 1.1rem;
+  }
+  
+  /* Deliverables list */
+  ul {
+    padding-left: 18px;
+    margin-bottom: 20px;
+  }
+  
+  li {
+    margin-bottom: 8px;
+  }
+  
+  /* Tech stack chips */
+  .tech-stack {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px;
+    margin-top: 12px;
+  }
+  
+  .tech-chip {
+    padding: 6px 12px;
+    border-radius: 20px;
+    font-size: 0.85rem;
+    background-color: #fdf1f5;
+    color: #e91e63;
+    font-weight: 500;
+  }
+  
+  /* Entry animation */
+  @keyframes dialogFade {
+    from {
+      opacity: 0;
+      transform: translateY(6px);
+    }
+    to {
+      opacity: 1;
+      transform: translateY(0);
+    }
+  }
+  
+  /* Mobile adjustments */
+  @media (max-width: 768px) {
+    .dialog-header h2 {
+      font-size: 1.4rem;
+    }
+  }
+  

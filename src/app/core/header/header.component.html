@@ -1,0 +1,31 @@
+<mat-toolbar color="primary" class="header">
+  <div class="container d-flex align-items-center justify-content-between">
+
+    <!-- Logo -->
+    <a routerLink="/" class="logo">BizCorp</a>
+
+    <!-- Desktop Nav -->
+    <nav class="nav-links d-none d-md-flex">
+      <a mat-button routerLink="/" routerLinkActive="active" [routerLinkActiveOptions]="{ exact: true }">Home</a>
+      <a mat-button routerLink="/about" routerLinkActive="active">About</a>
+      <a mat-button routerLink="/services" routerLinkActive="active">Services</a>
+      <a mat-button routerLink="/contact" routerLinkActive="active">Contact</a>
+    </nav>
+
+    <!-- Mobile Menu -->
+    <button
+      mat-icon-button
+      class="d-md-none"
+      [matMenuTriggerFor]="menu">
+      <mat-icon>menu</mat-icon>
+    </button>
+
+    <mat-menu #menu="matMenu">
+      <button mat-menu-item routerLink="/" routerLinkActive="active" [routerLinkActiveOptions]="{ exact: true }">Home</button>
+      <button mat-menu-item routerLink="/about" routerLinkActive="active">About</button>
+      <button mat-menu-item routerLink="/services" routerLinkActive="active">Services</button>
+      <button mat-menu-item routerLink="/contact" routerLinkActive="active">Contact</button>
+    </mat-menu>
+
+  </div>
+</mat-toolbar>

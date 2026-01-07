@@ -1,0 +1,32 @@
+.header {
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+    min-height: 64px;
+    background: #111;
+  
+    .logo {
+      margin-right: 24px;
+      font-size: 1.25rem;
+      font-weight: 600;
+      color: #ffffff;
+      text-decoration: none;
+      letter-spacing: 0.5px;
+    }
+  
+    .nav-links a {
+      font-weight: 500;
+      color: #ffffff;
+      opacity: 0.85;
+    }
+  
+    .nav-links a.active {
+      opacity: 1;
+      border-bottom: 2px solid #e91e63;
+    }
+    .nav-links a:hover {
+        opacity: 1;
+        transform: translateY(-1px);
+      }
+  }
+  

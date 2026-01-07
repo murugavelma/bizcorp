@@ -1,0 +1,71 @@
+<section class="hero">
+    <div class="container">
+      <div class="row align-items-center min-vh-75">
+        
+        <!-- Left content -->
+        <div class="col-md-7">
+          <h1 class="hero-title">
+            Building Modern, Scalable Web Applications
+          </h1>
+  
+          <p class="hero-subtitle">
+            We help businesses design and develop high-quality web solutions
+            using modern technologies and clean architecture.
+          </p>
+  
+          <div class="hero-actions">
+            <a mat-raised-button color="primary" routerLink="/contact">
+              Get in Touch
+            </a>
+  
+            <a mat-button routerLink="/services" class="ms-3">
+              Our Services
+            </a>
+          </div>
+        </div>
+  
+        <!-- Right space (intentional white space / future illustration) -->
+        <div class="col-md-5 d-none d-md-flex justify-content-end align-items-center">
+  <img
+    src="hero.svg"
+    alt="Modern web development illustration"
+    class="hero-illustration"
+  />
+</div>
+  
+      </div>
+    </div>
+  </section>
+
+  <!-- Services Preview -->
+<section class="services">
+    <div class="container">
+      
+      <div class="text-center mb-5">
+        <h2 class="section-title">Our Services</h2>
+        <p class="section-subtitle">
+          We provide end-to-end web solutions tailored to your business needs.
+        </p>
+      </div>
+  
+      <div class="row g-4">
+        @for (service of services; track service.title) {
+          <div class="col-md-4">
+            <mat-card class="service-card h-100">
+              <mat-card-content>
+                <mat-icon class="service-icon">
+                  {{ service.icon }}
+                </mat-icon>
+                <h3>{{ service.title }}</h3>
+                <p>{{ service.description }}</p>
+              </mat-card-content>
+            </mat-card>
+          </div>
+        }
+      </div>
+      
+  
+    </div>
+  </section>
+  
+  

@@ -1,0 +1,24 @@
+<div class="dialog-header">
+    <h2>{{ data.title }}</h2>
+    <button mat-icon-button mat-dialog-close>
+      <mat-icon>close</mat-icon>
+    </button>
+  </div>
+  <div class="dialog-content">
+  <p>{{ data.description }}</p>
+  
+  <h4>What’s Included</h4>
+  <ul>
+    @for (item of data.deliverables; track item) {
+      <li>{{ item }}</li>
+    }
+  </ul>
+  
+  <h4>Tools & Technologies</h4>
+  <div class="tech-stack">
+    @for (tech of data.tech; track tech) {
+      <span class="tech-chip">{{ tech }}</span>
+    }
+  </div>
+    </div>
+  

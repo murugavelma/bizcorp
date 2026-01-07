@@ -1,0 +1,45 @@
+.page-header {
+    background-color: #fafafa;
+    padding: 60px 0 40px;
+    text-align: center;
+  
+    h1 {
+      font-size: 2.2rem;
+      font-weight: 600;
+      margin-bottom: 8px;
+    }
+  
+    p {
+      color: #666;
+      max-width: 600px;
+      margin: 0 auto;
+    }
+  }
+
+  .services-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+    gap: 32px;
+  }
+  
+  .service-card {
+    background: #fff;
+    padding: 32px;
+    border-radius: 16px;
+    cursor: pointer;
+    box-shadow: 0 10px 30px rgba(0,0,0,0.06);
+    transition: transform 0.2s ease, box-shadow 0.2s ease;
+  }
+  
+  .service-card:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 14px 40px rgba(0,0,0,0.08);
+  }
+  
+  .view-more {
+    display: inline-block;
+    margin-top: 12px;
+    color: #e91e63;
+    font-weight: 500;
+  }
+  

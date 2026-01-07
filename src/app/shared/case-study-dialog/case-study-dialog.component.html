@@ -1,0 +1,23 @@
+<div class="dialog-header">
+    <h2>{{ data.title }}</h2>
+    <button mat-icon-button mat-dialog-close>
+      <mat-icon>close</mat-icon>
+    </button>
+  </div>
+  
+  <div class="dialog-content">
+    <p><strong>Context:</strong> {{ data.context }}</p>
+    <p><strong>Problem:</strong> {{ data.problem }}</p>
+    <p><strong>Solution:</strong> {{ data.solution }}</p>
+  
+    <div class="tech-stack">
+      @for (tech of data.tech; track tech) {
+        <span class="tech-chip">{{ tech }}</span>
+      }
+    </div>
+  
+    <p class="outcome">
+      <strong>Outcome:</strong> {{ data.outcome }}
+    </p>
+  </div>
+  

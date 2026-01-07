@@ -1,0 +1,114 @@
+<section class="page-header">
+    <div class="container">
+      <h1>About Us</h1>
+      <p>Learn more about our approach and values.</p>
+    </div>
+  </section>
+  
+  <section class="content">
+    <div class="container">
+      <p>
+        We are a team focused on building modern, scalable, and maintainable
+        web applications. Our approach combines clean architecture, thoughtful
+        UI design, and performance-focused development.
+      </p>
+  
+      <p>
+        We work closely with clients to understand their business needs and
+        deliver solutions that grow with them.
+      </p>
+    </div>
+  </section>
+
+  <section class="about-section">
+    <h2>How We Work</h2>
+  
+    <div class="work-container">
+  
+      <!-- Steps -->
+      <div class="work-steps">
+        @for (step of steps; track step.id) {
+          <div
+            class="work-step"
+            [class.active]="step.id === activeStep.id"
+            (click)="selectStep(step)">
+  
+            <mat-icon>{{ step.icon }}</mat-icon>
+            <span>{{ step.title }}</span>
+          </div>
+        }
+      </div>
+  
+      <!-- Content -->
+      <div class="work-content">
+        <h3>{{ activeStep.title }}</h3>
+        <p>{{ activeStep.description }}</p>
+      </div>
+  
+    </div>
+  </section>
+  
+  
+  <section class="about-section">
+    <h2>What We Value</h2>
+  
+    <div class="values-grid">
+      <div class="value-item">
+        <mat-icon>verified</mat-icon>
+        <h4>Quality</h4>
+        <p>Clean code and long-term maintainability.</p>
+      </div>
+  
+      <div class="value-item">
+        <mat-icon>visibility</mat-icon>
+        <h4>Transparency</h4>
+        <p>Clear communication and realistic timelines.</p>
+      </div>
+  
+      <div class="value-item">
+        <mat-icon>trending_up</mat-icon>
+        <h4>Scalability</h4>
+        <p>Solutions designed to grow with your business.</p>
+      </div>
+    </div>
+  </section>
+
+  <section class="about-section">
+    <h2>Case Studies</h2>
+    <p class="section-intro">
+      A few examples of how we approach real-world problems and deliver practical solutions.
+    </p>
+  
+    <div class="case-study-list">
+      @for (caseStudy of caseStudies; track caseStudy.title) {
+        <div
+          class="case-card clickable"
+          (click)="openCaseStudy(caseStudy)">
+    
+          <h3>{{ caseStudy.title }}</h3>
+          <p>{{ caseStudy.context }}</p>
+    
+          <span class="view-more">
+            View details →
+          </span>
+        </div>
+      }
+    </div>
+    
+  </section>
+  
+  
+
+  <section class="about-cta">
+    <h3>Have a project in mind?</h3>
+    <p>
+      Let’s discuss how we can help you build a reliable and scalable solution.
+    </p>
+  
+    <a mat-raised-button color="primary" routerLink="/contact">
+      Contact Us
+    </a>
+  </section>
+  
+  
+  

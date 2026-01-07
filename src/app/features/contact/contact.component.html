@@ -1,0 +1,66 @@
+<section class="page-header">
+  <div class="container">
+    <h1>Contact Us</h1>
+    <p>Tell us about your project and goals. We’ll review your message
+      and get back to you with clear next steps.
+    </p>
+  </div>
+</section>
+
+<section class="contact-steps">
+  <h3>What Happens Next</h3>
+
+  <div class="steps-container">
+    @for (step of steps; track step.id) {
+    <div class="step">
+      <div class="step-circle">
+        {{ step.id }}
+      </div>
+
+      <h4>{{ step.title }}</h4>
+      <p>{{ step.description }}</p>
+    </div>
+    }
+  </div>
+</section>
+
+
+
+<section class="content">
+  <div class="container">
+    <form [formGroup]="contactForm" (ngSubmit)="submit()" class="contact-form mx-auto">
+
+      <mat-form-field appearance="outline" class="w-100 mb-3">
+        <mat-label>Name</mat-label>
+        <input matInput formControlName="name" />
+      </mat-form-field>
+
+      <mat-form-field appearance="outline" class="w-100 mb-3">
+        <mat-label>Email</mat-label>
+        <input matInput formControlName="email" />
+      </mat-form-field>
+
+      <mat-form-field appearance="outline" class="w-100 mb-4">
+        <mat-label>Message</mat-label>
+        <textarea matInput rows="4" formControlName="message"></textarea>
+      </mat-form-field>
+
+      <button mat-raised-button color="primary" [disabled]="contactForm.invalid || isSubmitting">
+        {{ isSubmitting ? 'Sending...' : 'Send Message' }}
+      </button>
+
+      @if (isSuccess) {
+      <p class="success-note">
+        Thanks for reaching out. We’ll get back to you shortly.
+      </p>
+      }
+
+
+
+
+    </form>
+  </div>
+  <p class="contact-note">
+    We usually respond within 1–2 business days.
+  </p>
+</section>
